@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "home": "~/home",
+    "projects": "~/projects",
+    "experience": "~/experience",
+    "skills": "~/skills",
+    "contact": "~/contact",
+    "switch": "العربية"
+  },
+  "common": {
+    "available": "READY FOR OPPORTUNITIES",
+    "status": "ONLINE 24ms",
+    "mainNavigation": "Main navigation",
+    "toggleTheme": "Toggle light and dark theme",
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme",
+    "footer": "All rights reserved.",
+    "view": "preview --live ↗",
+    "projects": "View projects"
+  },
+  "hero": {
+    "prompt": "guest@ahmed-asaad:~$ whoami --verbose --identity=software-engineer",
+    "name": "Ahmed Asaad Abdel Aziz",
+    "role": "Junior Full Stack Software Engineer",
+    "location": "Alexandria, Egypt (UTC+2)",
+    "headline": "Building High-Performance, Production-Grade Web Applications.",
+    "description": "I build full stack web applications across frontend and backend with React, Next.js, Node.js, and TypeScript. I create reliable, bilingual (Arabic / English) digital experiences for growing businesses in the UAE and Saudi Arabia.",
+    "projects": "./view-projects.sh",
+    "resume": "$ cat Ahmed_Asaad_CV.pdf"
+  },
+  "sections": {
+    "skills": "$ ls -la ~/work/skills/production/",
+    "projects": "$ ls -la ~/work/experience/production/",
+    "contact": "$ ./send-message.sh --recipient=ahmed.as3ad48@gmail.com",
+    "experience": "Trajectory & Experience Log",
+    "education": "cat ~/credentials.json"
+  },
+  "contact": {
+    "title": "Initialize Connection",
+    "intro": "Looking for a Senior Frontend or Full Stack Engineer? Type your details below to dispatch.",
+    "name": "name:>",
+    "email": "email:>",
+    "message": "message:>",
+    "send": "[SEND EXECUTE] ▶",
+    "placeholderName": "e.g. Sultan / Software Engineer",
+    "placeholderEmail": "user@example.com",
+    "placeholderMessage": "# Describe scope, project timeline, or role parameters..."
+  }
+}

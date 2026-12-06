@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "home": "~/الرئيسية",
+    "projects": "~/المشاريع",
+    "experience": "~/الخبرة",
+    "skills": "~/المهارات",
+    "contact": "~/تواصل",
+    "switch": "English"
+  },
+  "common": {
+    "available": "متاح للفرص",
+    "status": "متصل 24ms",
+    "mainNavigation": "القائمة الرئيسية",
+    "toggleTheme": "التبديل بين الوضع الفاتح والداكن",
+    "switchToLight": "التبديل إلى الوضع الفاتح",
+    "switchToDark": "التبديل إلى الوضع الداكن",
+    "footer": "جميع الحقوق محفوظة.",
+    "view": "معاينة مباشرة ↗",
+    "projects": "عرض المشاريع"
+  },
+  "hero": {
+    "prompt": "guest@ahmed-asaad:~$ whoami --verbose --identity=software-engineer",
+    "name": "أحمد أسعد عبد العزيز",
+    "role": "مهندس برمجيات و Full Stack",
+    "location": "الإسكندرية، مصر (UTC+2)",
+    "headline": "أبني تطبيقات ويب عالية الأداء وجاهزة للإنتاج.",
+    "description": "أطوّر تطبيقات ويب متكاملة Full Stack تشمل الواجهات الأمامية والخلفية باستخدام React وNext.js وNode.js وTypeScript. أبني تجارب رقمية موثوقة ثنائية اللغة (العربية والإنجليزية) للشركات في الإمارات والسعودية.",
+    "projects": "./view-projects.sh",
+    "resume": "$ cat Ahmed_Asaad_CV.pdf"
+  },
+  "sections": {
+    "skills": "$ ls -la ~/work/skills/production/",
+    "projects": "$ ls -la ~/work/experience/production/",
+    "contact": "$ ./send-message.sh --recipient=ahmed.as3ad48@gmail.com",
+    "experience": "سجل الخبرة والمسار المهني",
+    "education": "cat ~/credentials.json"
+  },
+  "contact": {
+    "title": "ابدأ التواصل",
+    "intro": "هل تبحث عن مهندس واجهات أمامية أو Full Stack؟ أرسل تفاصيلك هنا.",
+    "name": "الاسم:",
+    "email": "البريد:",
+    "message": "الرسالة:",
+    "send": "[إرسال] ▶",
+    "placeholderName": "الاسم / المسمى الوظيفي",
+    "placeholderEmail": "user@example.com",
+    "placeholderMessage": "# اكتب نطاق المشروع أو الجدول الزمني أو تفاصيل الدور..."
+  }
+}
